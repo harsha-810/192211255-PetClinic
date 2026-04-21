@@ -1,0 +1,256 @@
+/* 
+    PetClinic Legal Design System 
+    Standalone Static Styles
+*/
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+:root {
+    --clinic-teal: #14B8A6;
+    --ocean-blue: #0EA5E9;
+    --bg-soft: #F1F5F9;
+    --text-dark: #1A1A2E;
+    --text-gray: #64748B;
+    --text-muted: #94A3B8;
+    --white: #FFFFFF;
+    --primary-gradient: linear-gradient(135deg, #14B8A6 0%, #0EA5E9 100%);
+    --radius-card: 24px;
+    --radius-btn: 12px;
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--bg-soft);
+    color: var(--text-dark);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 24px;
+    width: 100%;
+}
+
+/* Header & Navigation */
+header {
+    text-align: center;
+    margin-bottom: 48px;
+    animation: fadeInDown 0.8s ease-out;
+}
+
+.logo-container {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    background: var(--primary-gradient);
+    border-radius: 22px;
+    margin-bottom: 24px;
+    box-shadow: 0 12px 24px rgba(20, 184, 166, 0.3);
+    color: white;
+}
+
+.logo-container span {
+    font-size: 40px;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-bottom: 12px;
+    background: var(--primary-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    color: var(--text-gray);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Page Back Button */
+.back-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--text-gray);
+    font-weight: 600;
+    margin-bottom: 30px;
+    transition: var(--transition);
+    width: fit-content;
+}
+
+.back-nav:hover {
+    color: var(--clinic-teal);
+    transform: translateX(-5px);
+}
+
+/* Content Cards */
+.card {
+    background: var(--white);
+    border-radius: var(--radius-card);
+    padding: 48px;
+    box-shadow: var(--shadow-md);
+    margin-bottom: 30px;
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    animation: fadeInUp 0.8s ease-out;
+}
+
+.link-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 20px;
+}
+
+.nav-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 40px 24px;
+    background: var(--white);
+    border-radius: var(--radius-card);
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid rgba(15, 23, 42, 0.03);
+    transition: var(--transition);
+    box-shadow: var(--shadow-md);
+}
+
+.nav-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(20, 184, 166, 0.2);
+}
+
+.nav-card i {
+    width: 64px;
+    height: 64px;
+    background: var(--bg-soft);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--clinic-teal);
+    font-size: 32px;
+    margin-bottom: 20px;
+    transition: var(--transition);
+}
+
+.nav-card:hover i {
+    background: var(--primary-gradient);
+    color: white;
+}
+
+.nav-card span.card-title {
+    font-size: 20px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.nav-card span.card-desc {
+    font-size: 14px;
+    color: var(--text-gray);
+}
+
+/* Typography for Content Pages */
+.legal-content h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 40px 0 16px;
+    color: var(--text-dark);
+}
+
+.legal-content h2:first-child { margin-top: 0; }
+
+.legal-content p, .legal-content li {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: var(--text-dark);
+}
+
+.legal-content ul {
+    padding-left: 20px;
+}
+
+.legal-content .highlight {
+    color: var(--clinic-teal);
+    font-weight: 700;
+}
+
+/* Deletion Steps */
+.step-list {
+    list-style: none;
+    counter-reset: steps;
+}
+
+.step-item {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding: 20px;
+    background: var(--bg-soft);
+    border-radius: 16px;
+}
+
+.step-item::before {
+    counter-increment: steps;
+    content: counter(steps);
+    width: 32px;
+    height: 32px;
+    background: var(--primary-gradient);
+    border-radius: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+/* Footer */
+footer {
+    margin-top: auto;
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 14px;
+    border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+    .link-grid { grid-template-columns: 1fr; }
+    .card { padding: 30px 20px; }
+    h1 { font-size: 30px; }
+}
